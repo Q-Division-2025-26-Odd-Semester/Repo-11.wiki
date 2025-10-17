@@ -13,6 +13,7 @@ Conveyor Motor	Drives the roller conveyor that feeds cans into the crusher.
 Emergency Stop Switch	Cuts power to the system in case of malfunction.
 Wires, Breadboard, Connectors	For electrical connections and circuit building.
 
+Electrical and Mechanical components of gear mechanism
 Mechanical Components
 
 Component	Function
