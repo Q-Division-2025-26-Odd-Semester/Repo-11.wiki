@@ -1,26 +1,32 @@
-*  Key Areas of Information Gathering
-1. Project Objective
-- Purpose: Reduce volume of used cans for easier recycling and storage.
-- Scope: Automate the crushing process to minimize human effort and maximize efficiency.
-2. Design Considerations
-- Crushing Mechanism: Options include pneumatic, hydraulic, or motor-driven systems.
-- Frame Structure: Must be sturdy enough to withstand repeated force.
-- Can Size Compatibility: Standardize for common beverage can dimensions.
-- Safety Features: Emergency stop, shielded moving parts, overload protection.
-3. Core Components
-- Microcontroller: Acts as the brain of the system, controlling sensors and actuators.
-- Sensors: Detect can presence and position.
-- Actuators: Drive the crushing mechanism (e.g., pneumatic cylinder or motor).
-- Power Supply: Ensure adequate voltage and current for all components.
-- User Interface: Buttons, indicators, or touchscreens for operation.
-4. Fabrication Process
-- Material Selection: Mild steel or aluminum for frame; rubber or plastic for padding.
-- Assembly Steps: Cutting, welding, drilling, mounting electronics.
-- Testing: Validate crushing force, cycle time, and automation reliability.
-5. Automation and Control
-- Programming: Use Arduino, Raspberry Pi, or PLC for logic control.
-- Workflow: Can detection → actuator activation → crushing → reset.
-- Efficiency: Optimize timing and energy usage.
-6. Environmental and Economic Impact
-- Recycling Benefits: Reduces landfill waste and promotes reuse.
-- Cost Analysis: Compare manual vs automatic systems in terms of labor and throughput.
+Electrical Components
+
+Component	Function
+
+Microcontroller / Arduino	Controls the entire system — motor actuation, sensors, indicators, etc.
+Proximity Sensor / IR Sensor	Detects when a can is placed on the conveyor or in the crushing area.
+Limit Switch	Detects piston position (fully extended/retracted) to stop the motor at correct points.
+Servo Motor / DC Motor	Drives the crushing piston or mechanism.
+Relay Module	Switches high-power devices (motor, solenoid) using low-power control signals.
+Power Supply / Adapter	Provides electrical power (typically 12V or 24V DC).
+LED Indicators	Show machine status (ready, crushing, bin full, etc.).
+Conveyor Motor	Drives the roller conveyor that feeds cans into the crusher.
+Emergency Stop Switch	Cuts power to the system in case of malfunction.
+Wires, Breadboard, Connectors	For electrical connections and circuit building.
+
+Mechanical Components
+
+Component	Function
+
+Crusher Frame	Main structure supporting all components.
+Piston / Ram	Compresses the can; usually driven by a motor or pneumatic cylinder.
+Roller Conveyor	Moves cans into the crushing chamber automatically.
+Crushing Chamber	Encloses the can during crushing to ensure safety and direction of force.
+Gears / Linkages	Transmit motion from motor to crushing piston.
+Bin / Collector	Collects crushed cans automatically.
+Bearings and Shafts	Support rotation of conveyor rollers and mechanisms.
+Springs / Return Mechanism	Help retract the crusher plate after crushing.
+Housing / Cover	Safety enclosure for moving parts.
+Fasteners (Bolts, Nuts, Screws)	Join mechanical components securely.
+
+https://youtu.be/S1rUooUhZAo?si=SUGMvJApztALUAId
+
