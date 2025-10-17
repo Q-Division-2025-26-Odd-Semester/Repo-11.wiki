@@ -32,3 +32,38 @@ Fasteners (Bolts, Nuts, Screws)	Join mechanical components securely.
 
 https://youtu.be/S1rUooUhZAo?si=SUGMvJApztALUAId
 
+Rack and Pinon Mechanism
+
+⚙️ Mechanical Components
+The fundamental mechanical components are the rack and the pinion, which work together to convert rotational motion into linear motion, or vice versa.
+
+Rack (Linear Gear): This is a straight bar with teeth cut along its length. The teeth mesh with the pinion gear. The rack is the component that undergoes linear (straight-line) motion.
+
+
+
+Pinion (Circular Gear): This is a small, circular gear mounted on a shaft. It rotates and its teeth engage with the teeth on the rack, causing the rack to move.
+
+
+Housing and Supporting Structures: These components contain and protect the rack and pinion. They provide alignment and support to minimize friction and absorb operational stresses.
+
+Tie Rods (Automotive Steering): In automotive steering systems, tie rods connect the ends of the rack to the steering arms on the wheel spindles, translating the rack's linear motion into the turning of the wheels.
+
+Supporting Bearings: These components support the pinion shaft, allowing it to rotate with minimal friction and ensuring smooth operation.
+
+Anti-Backlash Mechanisms: These are often mechanical components (like split-pinions or torsion springs) designed to eliminate play (backlash) between the rack and pinion teeth for high-precision applications.
+
+⚡ Electrical Components
+In modern applications, particularly those involving automation or power assistance, electrical components are integrated to control and drive the mechanism.
+
+Electric Motor: This is the primary component that provides the rotational power to the pinion shaft. Common types include DC motors or servo/stepper motors in high-precision and CNC applications.
+
+Electronic Control Unit (ECU): This is a micro-controller-based system that receives input signals (e.g., from a steering wheel position sensor or a machine's program) and controls the electric motor's operation (speed, direction, torque) to achieve the desired rack movement.
+
+Sensors: Various sensors provide feedback to the ECU:
+
+Position Encoders/Sensors: Mounted on the motor or pinion shaft, they measure the rotational angle or linear position of the rack, ensuring accurate movement and control.
+
+Torque Sensors (in Electric Power Steering - EPS): Measure the force a driver applies to the steering wheel, signaling the ECU to provide appropriate power assistance from the electric motor.
+
+Wiring and Connectors: Electrical cables and connectors are needed to transmit power to the motor and data/signals between the sensors and the ECU.
+https://youtu.be/SwUqCod40jI
