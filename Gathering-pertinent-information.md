@@ -66,4 +66,5 @@ Position Encoders/Sensors: Mounted on the motor or pinion shaft, they measure th
 Torque Sensors (in Electric Power Steering - EPS): Measure the force a driver applies to the steering wheel, signaling the ECU to provide appropriate power assistance from the electric motor.
 
 Wiring and Connectors: Electrical cables and connectors are needed to transmit power to the motor and data/signals between the sensors and the ECU.
+
 https://youtu.be/SwUqCod40jI
