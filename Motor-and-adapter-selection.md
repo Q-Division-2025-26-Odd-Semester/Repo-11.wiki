@@ -1,5 +1,3 @@
-# 🛠 Automatic Can Crusher using 3.5 RPM DC Motor
-
 ## 7. Motor and Adapter Selection
 
 ---
@@ -45,8 +43,8 @@ We selected a **3.5 RPM DC Gear Motor** which provides:
 - Voltage = **12V**
 - Speed = **3.5 RPM**
 
-> Since available torque (1.5 N·m) >> required torque (0.153 N·m),  
-> The motor is **SAFE and SUITABLE**.
+Since available torque (1.5 N·m) >> required torque (0.153 N·m),  
+The motor is **SAFE and SUITABLE**.
 
 ---
 
@@ -62,7 +60,7 @@ P = 12 × 2 = **24 W**
 
 ---
 ## ADAPTER SELECTED:
-> **12V, 2A DC Adapter**
+**12V, 2A DC Adapter**
 This adapter is sufficient to drive the 3.5 RPM DC motor safely.
 
 
